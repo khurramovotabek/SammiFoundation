@@ -1,0 +1,44 @@
+* {
+    box-sizing: border-box;
+    font-family: "Courier New", Courier, monospace;
+}
+
+/* #1. display --> to specify the display of the element 
+    1. block --> to display the element as a block element ->  div, p, h1, h2, h3, h4, h5, h6
+    2. inline --> to display the element as an inline element -> a , span , img, strong, em
+    3. inline-block --> to display the element as an inline-block element -> to combine the properties of block and inline elements
+    4. none --> to hide the element */
+
+/* #2. display: flex --> to display the element as a flex container */
+
+/*#3. flex-direction --> to specify the direction of the flex items 
+    1. row --> to display the flex items in a row (default)
+    2. row-reverse --> to display the flex items in a row in reverse order
+    3. column --> to display the flex items in a column
+    4. column-reverse --> to display the flex items in a column in reverse order */
+
+/* #4. justify-content --> to specify the alignment of the flex items along the main axis 
+    1. flex-start --> to align the flex items at the start of the container (default)
+    2. flex-end --> to align the flex items at the end of the container
+    3. center --> to align the flex items at the center of the container
+    4. space-between --> to distribute the flex items evenly with space between them
+    5. space-around --> to distribute the flex items evenly with space around them
+    6. space-evenly --> to distribute the flex items evenly with equal space around them */
+
+/* #5. align-items --> to specify the alignment of the flex items along the cross axis 
+    1. stretch --> to stretch the flex items to fill the container (default)
+    2. flex-start --> to align the flex items at the start of the container
+    3. flex-end --> to align the flex items at the end of the container
+    4. center --> to align the flex items at the center of the container
+    5. baseline --> to align the flex items at the baseline of the container */
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    height: 100px;
+    background-color: #e6da08;
+    align-items: flex-end;
+}

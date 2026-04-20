@@ -1,0 +1,179 @@
+body {
+    background-color: bisque;
+    font-family: "Courier New", Courier, monospace;
+}
+
+h2 {
+    color: blue;
+    background-color: coral;
+    text-align: center;
+    font-size: 32px;
+}
+
+h3 {
+    color: green;
+    font-style: italic;
+}
+
+.subtitle {
+    color: rgb(21, 2, 2, 0.6);
+    background-color: rgb(255, 0, 0, 0.2);
+    text-align: center;
+    font-style: oblique;
+    text-decoration: underline;
+    font-size: 44px;
+}
+
+#updated {
+    color: orange;
+    font-style: italic;
+    font-weight: bold;
+}
+img {
+    width: 640px;
+    height: 360px;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+/* 1# color : 
+    1. usual way 
+    2. hex --> code 
+    3. rgb --> red green blue , alpha (optional)
+    */
+
+/* 2# backround color : backround font */
+/* 3# text-align --> position of the text in the container
+    1. center
+    2. right
+    3. left
+    4. default (depends on the language)
+     */
+/* 4# font-weight --> weight of the font 
+    1. bold
+    2. normal 
+    3. lighter
+    4. 100-900
+    */
+/* 5# font-style --> style of the font
+    1. normal
+    2. italic
+    3. oblique */
+
+/* 6# text-decoration --> decoration of the text
+    1. underline
+    2. overline
+    3. line-through
+    4. none */
+
+/* 7# font-size 
+    1. absolute size --> xx-small, x-small, small, medium, large, x-large, xx-large 
+    2. relative size --> larger, smaller
+    3. length --> px, em, rem, %, vw, vh */
+
+/* 8width and height of the element 
+    1. length --> px, em, rem, %, vw, vh 
+    2. auto --> default value 
+    3. max-width, min-width, max-height, min-height --> to set the maximum and minimum width and height of the element */
+
+/* 9# border --> border-width, border-style, border-color 
+    1. border-width --> thin, medium, thick, length 
+    2. border-style --> none, solid, dashed, dotted, double, groove, ridge, inset, outset 
+    3. border-color --> color */
+
+/* 10# padding --> padding-top, padding-right, padding-bottom, padding-left 
+    1. length --> px, em, rem, %, vw, vh 
+    2. auto --> default value */
+
+/* 11# margin --> margin-top, margin-right, margin-bottom, margin-left 
+    1. length --> px, em, rem, %, vw, vh 
+    2. auto --> default value */
+
+/* #12 cursor --> cursor of the mouse when it hovers over the element 
+    1. default
+    2. pointer
+    3. text
+    4. move
+    5. not-allowed
+    6. wait
+    7. progress
+    8. help
+    9. crosshair
+    10. grab
+    11. grabbing
+    12. zoom-in
+    13. zoom-out */
+
+/* #13 text-transform --> transform the text
+        1. uppercase
+        2. lowercase
+        3. capitalize
+     */
+/* #14 hover --> to change the style of the element when the mouse hovers over it 
+        1. :hover --> to change the style of the element when the mouse hovers over it 
+        2. :active --> to change the style of the element when it is active (clicked) 
+        3. :focus --> to change the style of the element when it is focused (clicked or tabbed) 
+        4. :visited --> to change the style of the element when it is visited (clicked) 
+        5. :link --> to change the style of the element when it is a link (not clicked) */
+
+/*  #15 transition --> to change the style of the element smoothly 
+        1. transition-property --> to specify the property to be transitioned 
+        2. transition-duration --> to specify the duration of the transition 
+        3. transition-timing-function --> to specify the timing function of the transition 
+        4. transition-delay --> to specify the delay of the transition */
+
+        
+.intial {
+    /* color: red; */
+    /* color: #ff0000; */
+    color: rgb(233, 4, 4);
+}
+
+.text-bold {
+    font-weight: bold;
+    background-color: rgb(57, 248, 9);
+    color: black;
+}
+
+.box {
+    background-color: rgb(39, 191, 2);
+    color: white;
+    font-size: 20px;
+    width: 500px;
+    height: 280px;
+    border: 10px solid black;#13 text-transform --> transform the text
+    padding: 20px;
+    margin: 15px;
+}
+
+.box2 {
+    background-color: rgb(248, 113, 2);
+    width: 600px;
+    height: 360px;
+    border: 5px solid red;
+    /* padding: 20px 40px; */ /* padding-top, padding-bottom, padding-right, padding-left */
+    padding: 10px 20px 30px 40px; /* padding-top, padding-right, padding-bottom, padding-left */
+    /* margin: 15px 25px; */ /* margin-top, margin-bottom, margin-right, margin-left */
+    margin: 15px 25px 35px 45px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background-color: rgb(23, 234, 4);
+    cursor: pointer;
+    border: 5px solid blue;
+    color: white;
+    text-transform: uppercase;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+    background-color: rgb(14, 125, 243);
+    border: 5px solid rgb(23, 181, 2);
+    color: black;
+    padding: 8px 16px;
+    font-weight: bold;
+}

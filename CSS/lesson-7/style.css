@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    font-family: "Courier New", Courier, monospace;
+}
+
+/* #1. display --> to specify the display of the element 
+    1. block --> to display the element as a block element ->  div, p, h1, h2, h3, h4, h5, h6
+    2. inline --> to display the element as an inline element -> a , span , img, strong, em
+    3. inline-block --> to display the element as an inline-block element -> to combine the properties of block and inline elements
+    4. none --> to hide the element */
+
+/* #2. display: flex --> to display the element as a flex container */
+
+/*#3. flex-direction --> to specify the direction of the flex items 
+    1. row --> to display the flex items in a row (default)
+    2. row-reverse --> to display the flex items in a row in reverse order
+    3. column --> to display the flex items in a column
+    4. column-reverse --> to display the flex items in a column in reverse order */
+
+/* #4. justify-content --> to specify the alignment of the flex items along the main axis 
+    1. flex-start --> to align the flex items at the start of the container (default)
+    2. flex-end --> to align the flex items at the end of the container
+    3. center --> to align the flex items at the center of the container
+    4. space-between --> to distribute the flex items evenly with space between them
+    5. space-around --> to distribute the flex items evenly with space around them
+    6. space-evenly --> to distribute the flex items evenly with equal space around them */
+
+/* #5. align-items --> to specify the alignment of the flex items along the cross axis 
+    1. stretch --> to stretch the flex items to fill the container (default)
+    2. flex-start --> to align the flex items at the start of the container
+    3. flex-end --> to align the flex items at the end of the container
+    4. center --> to align the flex items at the center of the container
+    5. baseline --> to align the flex items at the baseline of the container */
+
+/* #6 grid --> to display the element as a grid container 
+    1. grid-template-columns --> to specify the number of columns and their width 
+    2. grid-template-rows --> to specify the number of rows and their height 
+    3. gap --> to specify the gap between the grid items */
+
+/* #7 display: grid --> to display the element as a grid container 
+    1. grid-template-columns --> to specify the number of columns and their width 
+    2. grid-template-rows --> to specify the number of rows and their height 
+    3. gap --> to specify the gap between the grid items */
+
+/* #8 gap --> to specify the gap between the grid items 
+    1. row-gap --> to specify the gap between the rows 
+    2. column-gap --> to specify the gap between the columns 
+    3. gap --> to specify the gap between both rows and columns */
+
+/* #9 grid-template-columns: repeat(3, 1fr) --> to specify the number of columns and their width 
+    1. repeat(3, 1fr) --> to create 3 columns with equal width 
+    2. repeat(4, 1fr) --> to create 4 columns with equal width 
+    3. repeat(5, 1fr) --> to create 5 columns with equal width 
+    4. repeat(6, 1fr) --> to create 6 columns with equal width 
+    5. repeat(7, 1fr) --> to create 7 columns with equal width 
+    6. repeat(8, 1fr) --> to create 8 columns with equal width 
+    7. repeat(9, 1fr) --> to create 9 columns with equal width 
+    8. repeat(10, 1fr) --> to create 10 columns with equal width */
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    height: 100px;
+    background-color: #e6da08;
+    align-items: flex-end;
+}
+
+section {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+}
+
+section div {
+    height: 360px;
+    background-color: #2fce03;
+    margin: 10px;
+}
+
+aside {
+    display: grid;
+    /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+aside div {
+    height: 200px;
+    background-color: #1a03ec;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

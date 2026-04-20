@@ -1,0 +1,22 @@
+body {
+    background-color: bisque;
+    font-family: "Courier New", Courier, monospace;
+}
+
+h2 {
+    color: blue;
+}
+
+h3 {
+    color: green;
+    font-style: italic;
+}
+
+.subtitle {
+    color: red;
+}
+
+#updated {
+    color: orange;
+    font-style: italic;
+}
