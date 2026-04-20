@@ -5,8 +5,11 @@ body {
 
 h2 {
     color: blue;
+<<<<<<< HEAD
     background-color: coral;
     text-align: center;
+=======
+>>>>>>> e8c3421b0756f063dafb4d74953a0f0d62fa2dc6
 }
 
 h3 {
@@ -15,17 +18,22 @@ h3 {
 }
 
 .subtitle {
+<<<<<<< HEAD
     color: rgb(21, 2, 2, 0.6);
     background-color: rgb(255, 0, 0, 0.2);
     text-align: center;
     font-style: oblique;
     text-decoration: underline;
     font-size: 44px;
+=======
+    color: red;
+>>>>>>> e8c3421b0756f063dafb4d74953a0f0d62fa2dc6
 }
 
 #updated {
     color: orange;
     font-style: italic;
+<<<<<<< HEAD
     font-weight: bold;
 }
 img {
@@ -78,4 +86,6 @@ img {
     /* color: red; */
     /* color: #ff0000; */
     color: rgb(233, 4, 4);
+=======
+>>>>>>> e8c3421b0756f063dafb4d74953a0f0d62fa2dc6
 }
